@@ -171,10 +171,10 @@ class SerialisationService(
   }
 
   /**
-   * Ensure size does not get above 50
+   * Ensure size does not get above 50 and we don't insert duplicates
    */
   fun MutableList<DPDIssue>.addIssue(issue: DPDIssue): Boolean {
-    if (size >= 50) return false
+    if (size >= 50 || any {it == issue}) return false
     add(issue)
     return true
   }
@@ -269,7 +269,7 @@ class SerialisationService(
       }
       deserializeProductDefinition(dprDefinitionKotlinx.encodeToString(updated), issues)
     } catch (other: Throwable) {
-      throw other
+      issues.addIssue(DPDIssue("Unknown", DPDIssueType.UNKNOWN_ISSUE, other.message))
     }
     return Pair(null, issues)
   }
