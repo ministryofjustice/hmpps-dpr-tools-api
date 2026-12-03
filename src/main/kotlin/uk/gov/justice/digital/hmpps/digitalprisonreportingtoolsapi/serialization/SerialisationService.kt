@@ -174,7 +174,7 @@ class SerialisationService(
    * Ensure size does not get above 50 and we don't insert duplicates
    */
   fun MutableList<DPDIssue>.addIssue(issue: DPDIssue): Boolean {
-    if (size >= 50 || any {it == issue}) return false
+    if (size >= 50 || any { it == issue }) return false
     add(issue)
     return true
   }
