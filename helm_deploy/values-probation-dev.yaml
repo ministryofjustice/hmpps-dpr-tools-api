@@ -12,8 +12,11 @@ generic-service:
     ME_CASELOADS_API_HOST: https://manage-users-api-dev.hmpps.service.justice.gov.uk
     URL_ENV_SUFFIX: dev
     REDSHIFT_DATA_CLUSTER_ID: dpr-redshift-development
-    REDSHIFT_DATA_S3_LOCATION: dpr-working-development/reports
+    REDSHIFT_DATA_S3_LOCATION: dpr-working-development/reports_probation
     DPR_LIB_AWS_ACCOUNTID: "771283872747"
+    #    DPR_LIB_AWS_STS_ROLENAME: "dpr-reporting-probation-role"
+    REDSHIFT_EXTERNAL_SCHEMA: reports_probation
+    ATHENA_WORKGROUP: dpr-reporting-probation-athena-workgroup
 
   scheduledDowntime:
     enabled: true
