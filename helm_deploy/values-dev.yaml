@@ -14,7 +14,7 @@ generic-service:
     REDSHIFT_DATA_CLUSTER_ID: dpr-redshift-development
     REDSHIFT_DATA_S3_LOCATION: dpr-working-development/reports_prisons
     DPR_LIB_AWS_ACCOUNTID: "771283872747"
-    DPR_LIB_AWS_STS_ROLENAME: "dpr-reporting-prisons-role"
+#    DPR_LIB_AWS_STS_ROLENAME: "dpr-reporting-prisons-role"
     REDSHIFT_EXTERNAL_SCHEMA: reports_prisons
     ATHENA_WORKGROUP: dpr-reporting-prisons-athena-workgroup
 
