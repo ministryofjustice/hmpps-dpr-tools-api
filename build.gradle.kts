@@ -18,9 +18,9 @@ dependencies {
   implementation("org.postgresql:postgresql:42.7.15")
   implementation("uk.gov.justice.service.hmpps:hmpps-digital-prison-reporting-lib:18.10.0")
   implementation("com.google.code.gson:gson:2.15.0")
-  implementation("software.amazon.awssdk:redshiftdata:2.61.7")
-  implementation("software.amazon.awssdk:athena:2.61.7")
-  implementation("software.amazon.awssdk:sts:2.61.7")
+  implementation("software.amazon.awssdk:redshiftdata:2.61.8")
+  implementation("software.amazon.awssdk:athena:2.61.8")
+  implementation("software.amazon.awssdk:sts:2.61.8")
   implementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter:3.1.0")
   implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
